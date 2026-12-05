@@ -1,6 +1,28 @@
 {
-  "collected_at": "2026-12-04T19:54:27+09:00",
+  "collected_at": "2026-12-05T12:18:45+09:00",
   "items": [
+    {
+      "title": "“SK하이닉스, 美 뉴욕 60조 규모 낸드 공장 계획 접었다”",
+      "url": "https://www.etnews.com/20261205000039",
+      "source": "전자신문",
+      "category": "기사",
+      "published_at": "2026-12-05T08:36:16+09:00",
+      "summary": null,
+      "relevance_score": null,
+      "relevant_tags": [],
+      "ai_processed": false
+    },
+    {
+      "title": "6일 동안 꿈을 꾼건가, 깨고 보니 악몽…“아침에 팔 걸” 코스피 희망고문에 팔지도 못했다",
+      "url": "https://www.etnews.com/20261204000340",
+      "source": "전자신문",
+      "category": "기사",
+      "published_at": "2026-12-04T21:03:40+09:00",
+      "summary": null,
+      "relevance_score": null,
+      "relevant_tags": [],
+      "ai_processed": false
+    },
     {
       "title": "인텔, AI 대응 첨단 패키징 강화 “내년 EMIB-T 대량 생산 전환”",
       "url": "https://www.etnews.com/20261204000307",
@@ -13,44 +35,55 @@
       "ai_processed": false
     },
     {
-      "title": "AI 메모리가 끌어올린 수출 1조달러…삼성전자 첫 '2000억불 탑'",
-      "url": "https://www.etnews.com/20261204000169",
-      "source": "전자신문",
-      "category": "기사",
-      "published_at": "2026-12-04T12:16:08+09:00",
-      "summary": null,
-      "relevance_score": null,
-      "relevant_tags": [],
-      "ai_processed": false
-    },
-    {
-      "title": "코스피, 美 반도체주 강세에 장 초반 5600 돌파",
-      "url": "https://www.etnews.com/20261204000044",
-      "source": "전자신문",
-      "category": "기사",
-      "published_at": "2026-12-04T09:33:34+09:00",
-      "summary": null,
-      "relevance_score": null,
-      "relevant_tags": [],
-      "ai_processed": false
-    },
-    {
-      "title": "인텔, 'EMIB-T' 내년 양산 본격화...메모리 빅3와 검증 완료",
-      "url": "https://zdnet.co.kr/view/?no=20261204143035",
+      "title": "美 하원 정보위 \"젠슨 황, 10일 비공개 청문회 출석\"",
+      "url": "https://zdnet.co.kr/view/?no=20261205090858",
       "source": "ZDNet Korea",
       "category": "기사",
-      "published_at": "2026-12-04T17:00:01+09:00",
+      "published_at": "2026-12-05T10:10:47+09:00",
       "summary": null,
       "relevance_score": null,
       "relevant_tags": [],
       "ai_processed": false
     },
     {
-      "title": "젠슨 황 청문회 여파에도…엔비디아·K-AI 반도체 협력 순항 전망",
-      "url": "https://zdnet.co.kr/view/?no=20261204153156",
+      "title": "'넥스트 ASML' 키울 자본이 없다...유럽중앙은행서 나온 자성론",
+      "url": "https://zdnet.co.kr/view/?no=20261205083042",
       "source": "ZDNet Korea",
       "category": "기사",
-      "published_at": "2026-12-04T16:38:24+09:00",
+      "published_at": "2026-12-05T08:30:42+09:00",
+      "summary": null,
+      "relevance_score": null,
+      "relevant_tags": [],
+      "ai_processed": false
+    },
+    {
+      "title": "한 번 충전에 나흘 거뜬…'괴물 배터리’ 스마트폰 온다",
+      "url": "https://zdnet.co.kr/view/?no=20261204154201",
+      "source": "ZDNet Korea",
+      "category": "기사",
+      "published_at": "2026-12-05T08:22:37+09:00",
+      "summary": null,
+      "relevance_score": null,
+      "relevant_tags": [],
+      "ai_processed": false
+    },
+    {
+      "title": "젠슨 황, 멜라녹스 인수 때 中과 '비공개 합의' 인정",
+      "url": "https://www.thelec.kr/news/articleView.html?idxno=66369",
+      "source": "디일렉",
+      "category": "기사",
+      "published_at": "2026-12-04T22:37:08+09:00",
+      "summary": null,
+      "relevance_score": null,
+      "relevant_tags": [],
+      "ai_processed": false
+    },
+    {
+      "title": "삼전닉스 부사장, 무역의 날 '금탑산업훈장' 수훈",
+      "url": "https://www.thelec.kr/news/articleView.html?idxno=66408",
+      "source": "디일렉",
+      "category": "기사",
+      "published_at": "2026-12-04T22:31:49+09:00",
       "summary": null,
       "relevance_score": null,
       "relevant_tags": [],
@@ -95,17 +128,6 @@
       "source": "디일렉",
       "category": "기사",
       "published_at": "2026-12-03T17:39:33+09:00",
-      "summary": null,
-      "relevance_score": null,
-      "relevant_tags": [],
-      "ai_processed": false
-    },
-    {
-      "title": "SK하이닉스 새 CTO에 김종환…美에 빅테크 고객 전담 조직 마련",
-      "url": "https://www.thelec.kr/news/articleView.html?idxno=66315",
-      "source": "디일렉",
-      "category": "기사",
-      "published_at": "2026-12-03T15:05:49+09:00",
       "summary": null,
       "relevance_score": null,
       "relevant_tags": [],
