@@ -1,0 +1,29 @@
+{
+  "date": "2026-12-07",
+  "collected_at": "2026-12-07T11:58:51+09:00",
+  "total_items": 12,
+  "source_stats": [
+    {
+      "source": "전자신문",
+      "fetched": 30,
+      "keptAfterFilter": 4,
+      "error": null
+    },
+    {
+      "source": "ZDNet Korea",
+      "fetched": 30,
+      "keptAfterFilter": 2,
+      "error": null
+    },
+    {
+      "source": "디일렉",
+      "fetched": 50,
+      "keptAfterFilter": 6,
+      "error": null
+    }
+  ],
+  "deduped_count": 0,
+  "ai_processed_count": 0,
+  "fallback_count": 12,
+  "high_relevance_ratio": 0
+}
