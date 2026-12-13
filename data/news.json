@@ -1,12 +1,45 @@
 {
-  "collected_at": "2026-12-12T20:41:29+09:00",
+  "collected_at": "2026-12-13T18:25:08+09:00",
   "items": [
     {
-      "title": "HP가 그린 AI 업무 환경... \"PC가 회의록 쓰고 화이트보드 읽는다\"",
-      "url": "https://zdnet.co.kr/view/?no=20261211210149",
+      "title": "[ZD브리핑] 전국민이 함께 쓰는 '모두의 AI' 15일 나온다",
+      "url": "https://zdnet.co.kr/view/?no=20261213154751",
+      "source": "ZDNet Korea",
+      "category": "기타",
+      "published_at": "2026-12-13T15:47:51+09:00",
+      "summary": null,
+      "relevance_score": null,
+      "relevant_tags": [],
+      "ai_processed": false
+    },
+    {
+      "title": "삼성 준감위, 박학규 사업지원실장과 간담회…노사·주주환원 논의 예정",
+      "url": "https://zdnet.co.kr/view/?no=20261213101114",
       "source": "ZDNet Korea",
       "category": "기사",
-      "published_at": "2026-12-12T09:05:52+09:00",
+      "published_at": "2026-12-13T11:35:37+09:00",
+      "summary": null,
+      "relevance_score": null,
+      "relevant_tags": [],
+      "ai_processed": false
+    },
+    {
+      "title": "SK하이닉스, 2년 연속 'GSA 어워즈' 아·태 우수 반도체 기업상 수상",
+      "url": "https://zdnet.co.kr/view/?no=20261213090019",
+      "source": "ZDNet Korea",
+      "category": "기사",
+      "published_at": "2026-12-13T09:26:19+09:00",
+      "summary": null,
+      "relevance_score": null,
+      "relevant_tags": [],
+      "ai_processed": false
+    },
+    {
+      "title": "엔비디아, AI 서버 안 팔고 빌려준다",
+      "url": "https://www.thelec.kr/news/articleView.html?idxno=66735",
+      "source": "디일렉",
+      "category": "기사",
+      "published_at": "2026-12-13T00:05:51+09:00",
       "summary": null,
       "relevance_score": null,
       "relevant_tags": [],
@@ -18,17 +51,6 @@
       "source": "디일렉",
       "category": "기사",
       "published_at": "2026-12-10T13:57:12+09:00",
-      "summary": null,
-      "relevance_score": null,
-      "relevant_tags": [],
-      "ai_processed": false
-    },
-    {
-      "title": "딥엑스, CES서 로봇 AI 플랫폼 'DX-뉴턴' 첫 선",
-      "url": "https://www.thelec.kr/news/articleView.html?idxno=66649",
-      "source": "디일렉",
-      "category": "기사",
-      "published_at": "2026-12-10T13:56:04+09:00",
       "summary": null,
       "relevance_score": null,
       "relevant_tags": [],
