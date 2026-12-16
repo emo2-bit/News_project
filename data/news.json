@@ -1,6 +1,28 @@
 {
-  "collected_at": "2026-12-16T00:54:24+09:00",
+  "collected_at": "2026-12-16T18:41:43+09:00",
   "items": [
+    {
+      "title": "TSMC, 텍사스에 공장 건설…30.5조원 투자",
+      "url": "https://www.etnews.com/20261216000420",
+      "source": "전자신문",
+      "category": "기사",
+      "published_at": "2026-12-16T17:34:05+09:00",
+      "summary": null,
+      "relevance_score": null,
+      "relevant_tags": [],
+      "ai_processed": false
+    },
+    {
+      "title": "SK하이닉스, TSMC 주도 EUV 포토마스크 대형화 컨소시엄 합류",
+      "url": "https://www.thelec.kr/news/articleView.html?idxno=66902",
+      "source": "디일렉",
+      "category": "기사",
+      "published_at": "2026-12-16T13:57:01+09:00",
+      "summary": null,
+      "relevance_score": null,
+      "relevant_tags": [],
+      "ai_processed": false
+    },
     {
       "title": "인텔, 차세대 AI GPU로 국산 서버 개발한다",
       "url": "https://www.thelec.kr/news/articleView.html?idxno=66872",
@@ -51,39 +73,6 @@
       "source": "디일렉",
       "category": "기사",
       "published_at": "2026-12-15T16:20:01+09:00",
-      "summary": null,
-      "relevance_score": null,
-      "relevant_tags": [],
-      "ai_processed": false
-    },
-    {
-      "title": "세미에이아이, 사외이사에 노종원 전 SK하이닉스 사장",
-      "url": "https://www.thelec.kr/news/articleView.html?idxno=66866",
-      "source": "디일렉",
-      "category": "기사",
-      "published_at": "2026-12-15T15:05:29+09:00",
-      "summary": null,
-      "relevance_score": null,
-      "relevant_tags": [],
-      "ai_processed": false
-    },
-    {
-      "title": "동운아나텍, 삼성전자 출신 이창엽 부사장 영입",
-      "url": "https://www.thelec.kr/news/articleView.html?idxno=66847",
-      "source": "디일렉",
-      "category": "기사",
-      "published_at": "2026-12-15T10:49:38+09:00",
-      "summary": null,
-      "relevance_score": null,
-      "relevant_tags": [],
-      "ai_processed": false
-    },
-    {
-      "title": "닛케이 \"SK하이닉스, 日 반도체 후공정 공장 건설 추진\"",
-      "url": "https://www.thelec.kr/news/articleView.html?idxno=66836",
-      "source": "디일렉",
-      "category": "기사",
-      "published_at": "2026-12-15T09:48:15+09:00",
       "summary": null,
       "relevance_score": null,
       "relevant_tags": [],
