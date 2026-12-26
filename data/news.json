@@ -1,12 +1,34 @@
 {
-  "collected_at": "2026-12-25T11:07:59+09:00",
+  "collected_at": "2026-12-26T11:00:21+09:00",
   "items": [
     {
-      "title": "\"AI와 테크예술이 만났다\"...'AICON SEOUL' 31일 개최",
-      "url": "https://zdnet.co.kr/view/?no=20261224184337",
+      "title": "AI 반도체로 돈 벌더니…삼성전자, 남는 돈 굴려 이자만 7조 불렸다",
+      "url": "https://www.etnews.com/20261225000020",
+      "source": "전자신문",
+      "category": "기사",
+      "published_at": "2026-12-25T15:00:00+09:00",
+      "summary": null,
+      "relevance_score": null,
+      "relevant_tags": [],
+      "ai_processed": false
+    },
+    {
+      "title": "\"삼성전자, 새해 HBM 매출 1위\"",
+      "url": "https://zdnet.co.kr/view/?no=20261225180934",
       "source": "ZDNet Korea",
-      "category": "기타",
-      "published_at": "2026-12-24T18:43:37+09:00",
+      "category": "기사",
+      "published_at": "2026-12-25T18:15:03+09:00",
+      "summary": null,
+      "relevance_score": null,
+      "relevant_tags": [],
+      "ai_processed": false
+    },
+    {
+      "title": "싱가포르, 엔비디아 GPU 中 우회수출 의혹 '메가스피드' 기소 예정",
+      "url": "https://zdnet.co.kr/view/?no=20261225113221",
+      "source": "ZDNet Korea",
+      "category": "기사",
+      "published_at": "2026-12-25T12:21:24+09:00",
       "summary": null,
       "relevance_score": null,
       "relevant_tags": [],
